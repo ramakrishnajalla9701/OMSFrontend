@@ -1,0 +1,9 @@
+{
+  "navigationFallback": {
+    "rewrite": "/index.html",
+    "exclude": ["/images/*.{png,jpg,gif,webp}", "/static/*", "/favicon.ico"]
+  },
+  "globalHeaders": {
+    "cache-control": "no-store"
+  }
+}
